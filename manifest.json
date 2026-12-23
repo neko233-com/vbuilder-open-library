@@ -1,13 +1,13 @@
 {
   "schema": "vbuilder.assets/1",
-  "libraryVersion": "1.0.0",
+  "libraryVersion": "1.0.1",
   "releaseTag": "models-v1",
   "description": "External test models for vbuilder. Binary meshes live ONLY in GitHub Release models-v1, never in git.",
   "bundle": {
     "name": "vbuilder-test-models-1.0.0.zip",
     "url": "https://github.com/neko233-com/vbuilder-open-library/releases/download/models-v1/vbuilder-test-models-1.0.0.zip",
-    "sha256": "48ded779bfeeb98e1652a30e7ada3c196d10f311bffb8194effbcd2c071f1368",
-    "bytes": 4206063
+    "sha256": "23cdb499995d463f8ade13402934b847dda35f62ce0cd56a813a7d9a0b46904e",
+    "bytes": 2518709
   },
   "items": [
     {
@@ -41,14 +41,14 @@
       "description": "High-poly stress test model (~199k faces) for inspect/convert/load tests."
     },
     {
-      "name": "anime-character-obj",
-      "url": "https://github.com/neko233-com/vbuilder-open-library/releases/download/models-v1/anime-character.obj",
-      "sha256": "d3813c82b284b2d7fa3e93ce49f4b5fd1b00e455f9418f1e3bf8dc00e8de8c14",
-      "bytes": 12084752,
+      "name": "level-blockout-obj",
+      "url": "https://github.com/neko233-com/vbuilder-open-library/releases/download/models-v1/level-blockout.obj",
+      "sha256": "5ff4360f18c7b2b0c5b51adbf3e5756233a117d3f310def1300f9ff85c50d343",
+      "bytes": 1260065,
       "format": "obj",
-      "min_faces": 40000,
+      "min_faces": 12000,
       "require_watertight": true,
-      "description": "OBJ text mesh export of the anime figurine."
+      "description": "OBJ text mesh export of the level blockout (all parts watertight on round-trip)."
     },
     {
       "name": "open-sheet-obj",
@@ -58,7 +58,7 @@
       "format": "obj",
       "min_faces": 4,
       "require_watertight": false,
-      "description": "Deliberately open non-watertight OBJ for negative watertight checks."
+      "description": "Deliberately open non-watertight OBJ for negative topology checks."
     }
   ]
 }

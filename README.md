@@ -29,6 +29,6 @@ Manifest schema: `vbuilder.assets/1`. Each entry in `items` has `name`, `url` (H
 - `anime-character.glb` — teal twin-tails anime sailor figurine (`--scene`, 45 named parts, PBR materials).
 - `level-blockout.glb` — cross-canal level blockout (castle, village, pine forest, market docks, bridges).
 - `stress-highpoly.glb` — ~199k-face high-poly stress model.
-- `anime-character.obj` — OBJ text export of the figurine.
+- `level-blockout.obj` — OBJ text export of the level blockout (all parts watertight on round-trip, 1.26 MB).
 - `open-sheet.obj` — deliberately open sheet (non-watertight) for negative checks.
 - `vbuilder-test-models-1.0.0.zip` — all of the above in one archive (verified via `bundle` in `manifest.json`).
