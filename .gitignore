@@ -1,0 +1,8 @@
+# Binary meshes never enter this repo's git history — they live in GitHub Releases.
+*.glb
+*.obj
+*.stl
+*.ply
+*.zip
+dist/
+build/
